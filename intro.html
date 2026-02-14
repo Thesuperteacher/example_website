@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to HTML - Course</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .lesson-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .lesson-content h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+
+        .lesson-content h3 {
+            color: #3498db;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .lesson-content p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .code-block {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 1rem;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+        }
+
+        .lesson-nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+            gap: 1rem;
+        }
+
+        .lesson-nav a {
+            flex: 1;
+        }
+
+        .btn-secondary {
+            background-color: #95a5a6;
+        }
+
+        .btn-secondary:hover {
+            background-color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Menu Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">HTML Course</h1>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="intro.html" class="nav-link active">Intro</a></li>
+                <li class="nav-item"><a href="lists.html" class="nav-link">Lists</a></li>
+                <li class="nav-item"><a href="images.html" class="nav-link">Images</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="lesson-content">
+            <h2>Introduction to HTML</h2>
+            
+            <h3>What is HTML?</h3>
+            <p>HTML (HyperText Markup Language) is the standard markup language for creating web pages. It provides the structure and content of web pages by using a system of tags and elements.</p>
+
+            <h3>Basic Structure</h3>
+            <p>Every HTML document has a basic structure. Here's the minimum required code:</p>
+            <div class="code-block">
+&lt;!DOCTYPE html&gt;<br>
+&lt;html lang="en"&gt;<br>
+&nbsp;&nbsp;&lt;head&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;meta charset="UTF-8"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;title&gt;Page Title&lt;/title&gt;<br>
+&nbsp;&nbsp;&lt;/head&gt;<br>
+&nbsp;&nbsp;&lt;body&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Hello World&lt;/h1&gt;<br>
+&nbsp;&nbsp;&lt;/body&gt;<br>
+&lt;/html&gt;
+            </div>
+
+            <h3>Key Elements</h3>
+            <p><strong>&lt;!DOCTYPE html&gt;</strong> - Declares the document type as HTML5</p>
+            <p><strong>&lt;html&gt;</strong> - Root element that wraps the entire page</p>
+            <p><strong>&lt;head&gt;</strong> - Contains metadata and links to styles</p>
+            <p><strong>&lt;body&gt;</strong> - Contains the visible content of the page</p>
+
+            <h3>Common Tags</h3>
+            <p><strong>&lt;h1&gt; to &lt;h6&gt;</strong> - Headings (h1 is the largest)</p>
+            <p><strong>&lt;p&gt;</strong> - Paragraph</p>
+            <p><strong>&lt;a&gt;</strong> - Links</p>
+            <p><strong>&lt;br&gt;</strong> - Line break</p>
+            <p><strong>&lt;strong&gt;</strong> - Bold text</p>
+            <p><strong>&lt;em&gt;</strong> - Italic text</p>
+
+            <div class="lesson-nav">
+                <a href="index.html" class="btn btn-secondary">← Back to Home</a>
+                <a href="lists.html" class="btn">Next: Lists →</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 HTML Course. All rights reserved.</p>
+    </footer>
+</body>
+</html>
